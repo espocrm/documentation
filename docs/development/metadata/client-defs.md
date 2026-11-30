@@ -130,6 +130,31 @@ A list view mode list. E.g. *list*, *kanban*.
 
 View mode icon classes. mode => class map.
 
+## detailViewModeList
+
+*string[]*
+
+Detail view modes.
+
+## detailDefaultViewMode
+
+*boolean*
+
+A default detail view mode.
+
+
+## detailViewModes
+
+*object<string, object\>*
+
+### storeView
+
+*boolean*
+
+*As of v10.2.*
+
+To store the view to be re-used when navigating back.
+
 ## saveErrorHandlers
 
 Save error handlers. See [here](../frontend/save-error-handlers.md).
