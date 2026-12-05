@@ -16,6 +16,7 @@ In this article:
 * [Example](#example)
 * [Special Permissions](#special-permissions)
 * [Collaborators](#collaborators)
+* [Scopes](#scopes)
 * [See also](#see-also)
 
 ## Overview
@@ -215,6 +216,18 @@ Access prerequisites:
 
 - Assignment Permission is required to be able to add a user to collaborators.
 - Edit access to a record is required to be able to add collaborators.
+
+## Scopes
+
+This section describes some special scopes.
+
+### Import
+
+Allows record import. Additionally, it allows import emails from EML.
+
+!!! warning
+
+    Users with access to the Import scope should be considered privileged users, as importing data can perform extensive changes and have significant impact on the system.
 
 ## See also
 
