@@ -219,7 +219,7 @@ Access prerequisites:
 
 ## Scopes
 
-This section describes some special scopes.
+This section describes some special scopes configurable in Roles. 
 
 ### Import
 
