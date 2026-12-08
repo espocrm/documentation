@@ -35,3 +35,11 @@ Whether the command is listed when running `bin/command`.
 *As of v8.3.*
 
 Do not load the system user.
+
+## maxArgumentCount
+
+*integer|null*
+
+*As of v10.2.*
+
+The max number of positional arguments. If more are passed, the command is not run and an error is printed. Null or not set means not limited.
