@@ -325,6 +325,7 @@ nav:
               - 'entityTemplates': 'development/metadata/app-entity-templates.md'
               - 'entryPoints': 'development/metadata/app-entry-points.md'
               - 'export': 'development/metadata/app-export.md'
+              - 'extensions': 'development/metadata/app-extensions.md'
               - 'fieldProcessing': 'development/metadata/app-field-processing.md'
               - 'file': 'development/metadata/app-file.md'
               - 'fileStorage': 'development/metadata/app-file-storage.md'

@@ -66,6 +66,7 @@ In this article:
   * [entityTemplates](metadata/app-entity-templates.md)
   * [entryPoints](metadata/app-entry-points.md)
   * [export](metadata/app-export.md)
+  * [extensions](metadata/app-extensions.md)
   * [fieldProcessing](metadata/app-field-processing.md)
   * [file](metadata/app-file.md)
   * [fileStorage](metadata/app-file-storage.md)
