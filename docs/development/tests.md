@@ -36,7 +36,7 @@ This config will be used for test instances that are built for each test.
 Before running tests, you need to build for testing:
 
 ```
-grunt test
+npm run build-test
 ```
 
 Running tests:
