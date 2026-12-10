@@ -29,7 +29,7 @@ Using the main EspoCRM repository. Contributors should use this approach.
 6. Run `composer install` if Composer is installed globally (or, `php composer.phar install`, if locally).
 7. Run `npm ci`.
 
-Then, you can build by running `grunt`.
+Then, you can build by running `npm run build`.
 
 To build a proper *config.php* file and populate database you can run installation. Open `http(s)://{YOUR_CRM_URL}/install` location in the browser. It's assumed that your webserver is properly [configured](../administration/server-configuration.md).
 
@@ -44,18 +44,13 @@ After building, you will be able to run the instance in your browser right from 
 ### Building
 
 1. Change to the project's root directory.
-2. Run Grunt with `grunt`.
+2. Build with `npm run build`.
 
 The build will be created in the `build` directory.
 
-!!! note
-
-    By default, grunt installs composer dependencies. You can skip it by running `grunt offline`.
-
-
 #### Javascript transpiling
 
-Building with *grunt* includes the transpiling step. You can also run it manually with the following commands.
+Building includes the transpiling step. You can also run it manually with the following commands.
 
 Transpile all:
 
@@ -81,7 +76,7 @@ Preparation:
 
 1. Fetch tags to your git repository from the remote: `git fetch --tags`.
 2. Checkout to a needed version tag (or don't if you want to test upgrade to the most recent commit).
-3. Build EspoCRM with grunt (see above how to build).
+3. Build EspoCRM (see above how to build).
 
 Build the upgrade package with the command:
 
