@@ -71,6 +71,7 @@ The list of parameters along with their default values. This is not a full list 
 * `activitiesCreateButtonMaxCount` – `3` – a max number of create buttons to display on the Activities page (as of v7.2);
 * `listViewSettingsDisabled` – `false` – disable list view settings (as of v8.1);
 * `tabQuickSearch` – `true` – tab quick search in the navbar (as of v8.5);
+* `clientPwa` – `true` – enables PWA (as of v10.2);
 
 ### Access control
 
