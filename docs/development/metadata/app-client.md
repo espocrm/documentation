@@ -80,3 +80,51 @@ A favicon image. SVG or PNG The default value: `client/img/favicon.svg`.
 
 An alternate 16px ICO favicon image. The default value: `client/img/favicon.ico`.
 
+## manifestIconList
+
+*Object[]*
+
+*As of v10.2.*
+
+Icons for the web application manifest. Paths are relative to the application root. Use `__APPEND__` to append custom values w/o removing existing.
+
+Example:
+
+```json
+{
+    "manifestIconList": [
+        "__APPEND__",
+        {
+            "src": "client/custom/img/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
+```
+
+### src
+
+*string*
+
+An icon path. Required.
+
+### sizes
+
+*string*
+
+Sizes. E.g. `196x196`, `any`.
+
+### type
+
+*string*
+
+A MIME type. E.g. `image/png`, `image/svg+xml`.
+
+### purpose
+
+*string*
+
+A purpose. E.g. `any`, `maskable`, `monochrome`.
+
