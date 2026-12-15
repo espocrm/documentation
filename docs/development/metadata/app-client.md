@@ -84,7 +84,7 @@ An alternate 16px ICO favicon image. The default value: `client/img/favicon.ico`
 
 *Object[]*
 
-*As of v10.2.*
+*As of v11.0.*
 
 Icons for the web application manifest. Paths are relative to the application root. Use `__APPEND__` to append custom values w/o removing existing.
 

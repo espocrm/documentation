@@ -40,6 +40,6 @@ Do not load the system user.
 
 *integer|null*
 
-*As of v10.2.*
+*As of v11.0.*
 
 The max number of positional arguments. If more are passed, the command is not run and an error is printed. Null or not set means not limited.

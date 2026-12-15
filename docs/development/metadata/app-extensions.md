@@ -2,7 +2,7 @@
 
 Path: metadata > app > extensions.
 
-*As of v10.2.*
+*As of v11.0.*
 
 Built-in knowledge about extensions, used by the instance manager (`bin/instance`). An extension-name => defs map. Keys are canonical extension names: lowercase letters, digits and hyphens, starting with a letter.
 

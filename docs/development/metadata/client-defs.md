@@ -151,7 +151,7 @@ A default detail view mode.
 
 *boolean*
 
-*As of v10.2.*
+*As of v11.0.*
 
 To store the view to be re-used when navigating back.
 
