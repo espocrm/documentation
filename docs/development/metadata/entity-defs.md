@@ -335,7 +335,7 @@ Do not print the field in the OpenAPI spec.
 
 *As of v11.0.*
 
-A schema builder for the field in the API specification. Overrides the one defined for the field type. Should implement Espo\\Tools\\OpenApi\\FieldSchemaBuilder.
+A schema builder for the field in the API specification. Overrides the one defined for the field type.
 
 ### isPersonalData
 
