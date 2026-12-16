@@ -8,6 +8,14 @@ A class for building a where clause for duplicate checking.
 
 Must implement `Espo\Core\Duplicate\WhereBuilder` interface.
 
+## controllerClassName
+
+*class-string<Espo\Core\Controllers\RecordBase\>*
+
+*As of v11.0.*
+
+A controller class name. Has priority over a controller class in the `Controllers` namespace. Applicable only to entity scopes.
+
 ## defaultsPopulatorClassName
 
 *class-string<Espo\Core\Record\Defaults\Populator\>*
