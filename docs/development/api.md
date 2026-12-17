@@ -55,8 +55,7 @@ See also:
 * [DataPrivacy](api/data-privacy.md) – erasing personal data;
 * [Admin/EntityType](api/admin-entity-type.md) – managing entity types, fields, links and formula scripts;
 * [Admin/Labels](api/admin-labels.md) – managing translation labels;
-* [Admin/MessageTemplate](api/admin-message-template.md) – managing notification and system email templates;
-* [Account](api/account.md) – (to be removed in favor of the API reference)
+* [Admin/MessageTemplate](api/admin-message-template.md) – managing notification and system email templates.
 
 ### OpenAPI specification
 

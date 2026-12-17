@@ -423,7 +423,6 @@ nav:
             - 'Admin/EntityType': 'development/api/admin-entity-type.md'
             - 'Admin/Labels': 'development/api/admin-labels.md'
             - 'Admin/MessageTemplate': 'development/api/admin-message-template.md'
-            - 'Account': 'development/api/account.md'
           - 'Misc':
             - 'Search parameters': 'development/api-search-params.md'
             - 'Usage tutorial': 'development/api-tutorial.md'
