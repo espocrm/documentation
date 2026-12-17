@@ -416,6 +416,13 @@ nav:
             - 'Attachment': 'development/api/attachment.md'
             - 'I18n': 'development/api/i18n.md'
             - 'Metadata': 'development/api/metadata.md'
+            - 'Layout': 'development/api/layout.md'
+            - 'Meeting/Call': 'development/api/meeting-call.md'
+            - 'TargetList': 'development/api/target-list.md'
+            - 'DataPrivacy': 'development/api/data-privacy.md'
+            - 'Admin/EntityType': 'development/api/admin-entity-type.md'
+            - 'Admin/Labels': 'development/api/admin-labels.md'
+            - 'Admin/MessageTemplate': 'development/api/admin-message-template.md'
             - 'Account': 'development/api/account.md'
           - 'Misc':
             - 'Search parameters': 'development/api-search-params.md'
