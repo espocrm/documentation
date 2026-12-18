@@ -12,13 +12,13 @@ Erased values are set to empty. Email addresses and phone numbers are replaced w
 
 Payload attributes:
 
-* fieldList – fields to erase (array).
+* fields – fields to erase (array).
 
 Payload example:
 
 ```json
 {
-    "fieldList": [
+    "fields": [
         "emailAddress",
         "phoneNumber",
         "addressStreet"
