@@ -92,9 +92,6 @@ Stored preset filters are available only for the user who created them.
 To create a preset, first, add needed field filters. Then click *Save Filter* from the dropdown to the left of the
 text filter input. Enter a filter name and save.
 
-To remove an existing preset, first, select the preset, then click *Remove Filter* from the dropdown to the left of the
-text filter input.
-
 You can combine preset filters with boolean filters. You can also add more field filters while a preset is selected.
 In this case, all field filters as from the selected preset will show up.
 
