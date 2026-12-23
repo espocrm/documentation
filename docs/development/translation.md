@@ -14,9 +14,7 @@ node po.js en_EN
 
 (specify the needed language instead of en_EN)
 
-The file will be created in the `build` directory.
-
-After that you can translate the generated PO file.
+The file will be created in the `build` directory. After that, you can translate the generated PO file.
 
 ### Building language files from PO file
 
