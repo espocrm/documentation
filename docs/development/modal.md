@@ -125,7 +125,7 @@ this.createView('dialog', 'custom:views/modals/my-dialog', {
 });
 ```
 
-## Simple dialog w/o separate view
+## Simple dialog
 
 ```js
 import View from 'view';
