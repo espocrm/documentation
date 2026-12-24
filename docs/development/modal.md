@@ -128,27 +128,43 @@ this.createView('dialog', 'custom:views/modals/my-dialog', {
 ## Simple dialog w/o separate view
 
 ```js
-this.createView('dialog', 'views/modal', {
-    templateContent: '<p>{{complexText viewObject.options.message}}</p>',
-    headerText: 'Hello world',
-    backdrop: true,
-    message: 'Some *message*\n\nHello world!',
-    buttonList: [
-        {
-            name: 'doSomething',
-            label: this.translate('Do Something'),
-            onClick: () => {
-                // Do something.
-                this.close();
-            },
-            style: 'primary',
-        },
-        {
-            name: 'close',
-            label: this.translate('Close'),
-        }
-    ],
-}, view => {
-    view.render();
-});
+import View from 'view';
+import ModalView from 'views/modal';
+
+export default class MyView extends View {
+
+    async showMyDialog() {
+        const view = new MyModalView({
+            headerText: 'Hello world',
+            backdrop: true,
+            message: 'Some *message*\n\nHello world!',
+            buttonList: [
+                {
+                    name: 'doSomething',
+                    label: this.translate('Do Something'),
+                    onClick: () => {
+                        // Do something.
+                        view.close();
+                    },
+                    style: 'primary',
+                },
+                {
+                    name: 'close',
+                    label: this.translate('Close'),
+                },
+            ],
+        });
+
+        await this.assignView('dialog', view);
+        await view.render();
+    }
+}
+
+class MyModalView extends ModalView {
+
+    // language=Handlebars
+    templateContent = `
+        {{complexText viewObject.options.message}}
+    `
+}
 ```
