@@ -34,6 +34,4 @@
 
 ```
 
-Original content can be copied from the file `client/modules/crm/res/templates/campaign/unsubscribe.tpl`.
-
 The same logic is available for Subscribe Again template. Use `subscribeTemplate` parameter to define a custom template.
