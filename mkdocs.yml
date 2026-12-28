@@ -412,6 +412,7 @@ nav:
             - 'CRUD operations': 'development/api/crud.md'
             - 'Related records': 'development/api/relationships.md'
             - 'Stream': 'development/api/stream.md'
+            - 'App': 'development/api/app.md'
             - 'CurrencyRate': 'development/api/currency-rate.md'
             - 'Attachment': 'development/api/attachment.md'
             - 'I18n': 'development/api/i18n.md'

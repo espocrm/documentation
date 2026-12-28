@@ -1,6 +1,8 @@
 ---
 search:
-  boost: 2
+  boost: 3
+tags:
+  - api
 ---
 
 # API Overview
@@ -45,6 +47,7 @@ See also:
 * [CRUD operations](api/crud.md) – an article on create, read, update, delete operations;
 * [Related records](api/relationships.md) – working with links;
 * [Stream](api/stream.md) – working with the Stream;
+* [App](api/app.md) – current user data, obtaining an access token;
 * [CurrencyRate](api/currency-rate.md) – currency conversion rates;
 * [Attachment](api/attachment.md) – working with file attachments;
 * [I18n](api/i18n.md) – internationalization;
@@ -149,6 +152,8 @@ Returns:
 * `acl` – information about user access
 * `preferences` – user preferences
 * `user` – user record attributes
+
+See [more](api/app.md) about the endpoint.
 
 ## Error codes
 
