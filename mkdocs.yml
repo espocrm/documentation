@@ -13,7 +13,7 @@ extra:
     - icon: fontawesome/brands/github
       link: https://github.com/espocrm/espocrm/
     - icon: fontawesome/brands/docker
-      link: https://hub.docker.com/u/espocrm
+      link: https://hub.docker.com/_/espocrm
 
 markdown_extensions:
   - admonition
