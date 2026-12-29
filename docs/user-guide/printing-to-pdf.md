@@ -104,10 +104,11 @@ When editing a template in the code view and using template helpers, you need to
 
 If some characters are not displayed in generated PDF files, it can be usually solved by changing the font in the template. For the Arabic language, use 'AlArabiya' font, for Chinese, use 'CID-0 cs'.
 
-
 ### Access to templates
 
-An administrator can add the *Templates* tab under Administration > User Interface. Access to templates must be defined in Roles (the *Templates* scope).
+To be able to use a PDF template for printing, a regular user must have access to it. Access is controller by roles with the *PDF Templates* scope. A regular user can be also granted with edit access.
+
+An administrator can add the *Templates* tab under Administration > User Interface.
 
 ### Page numbering
 
